@@ -1,0 +1,24 @@
+.numbers {
+    font-size: 24px;
+    font-family: sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 20px;
+
+    span {
+        padding: 4px 8px;
+        font-weight: bold;
+    }
+}
+
+.generate-colors(@n) when (@n > 0) {
+    .generate-colors(@n - 1);
+    @r: @n;
+    @g: 256 - @n;
+    .n@{n} {
+        color: rgb(@r, @g, 0);
+    }
+}
+
+.generate-colors(100);

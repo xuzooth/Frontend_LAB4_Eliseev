@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 860px;
+}
+.wrapper .logo {
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+.wrapper nav {
+  background: #e8e8e8;
+  padding: 12px 20px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.wrapper nav a {
+  color: #5c35cc;
+  text-decoration: none;
+  font-size: 14px;
+}
+.wrapper nav a:hover {
+  text-decoration: underline;
+}
+.wrapper .hero {
+  background: #e8e8e8;
+  padding: 40px 20px;
+  margin-bottom: 16px;
+  text-align: center;
+  color: #555;
+  font-size: 15px;
+}
+.wrapper .columns {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.wrapper .columns .column {
+  background: #e8e8e8;
+  padding: 40px 16px;
+  margin-bottom: 16px;
+  flex: 1;
+  text-align: center;
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+footer {
+  background: #e8e8e8;
+  padding: 16px;
+  margin-bottom: 16px;
+  width: 100%;
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
+/*# sourceMappingURL=style.css.map */
